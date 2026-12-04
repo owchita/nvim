@@ -2,7 +2,7 @@
 vim.opt.cursorline = true
 vim.opt.number = true
 vim.opt.relativenumber = true
-vim.cmd("colorscheme kanagawa-dragon")
+vim.cmd("colorscheme vim")
 
 -- Mouse
 vim.opt.mouse = ""
